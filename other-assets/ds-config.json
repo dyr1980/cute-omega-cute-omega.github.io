@@ -2622,7 +2622,7 @@
       },
       "*arena.ai": {
         ".*": {
-          verifyHost: "mta-sts.arena.ai",
+          verifyHost: "openpgpkey.arena.ai",
           sni: "arena.ai",
         },
       },
@@ -3388,7 +3388,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612120903,
+      version: 202612130736,
       id: "io.github.cute-omega",
     },
   },
